@@ -21,7 +21,7 @@
     "node-opcua-certificate-manager": "2.189.0",
     "node-opcua-client": "2.187.34",
     "node-opcua-debug": "2.186.7",
-    "node-opcua-nodeid": "2.187.32"
+    "node-opcua-nodeid": "2.189.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
